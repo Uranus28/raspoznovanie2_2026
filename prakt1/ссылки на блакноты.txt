@@ -1,0 +1,4 @@
+prakt1:
+https://colab.research.google.com/drive/1XUhg1SX6Nj0501hslXe8KCH_e1OLbLn_?usp=sharing
+prakt1.1:
+https://colab.research.google.com/drive/1sjI0w5p3WOBKlW7GlFN_DrbSnX8hmRMv?usp=sharing
